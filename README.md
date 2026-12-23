@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Pallavi sahal</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
-<img align="right” alt="coding”  width="500" height="350" alt="68747470733a2f2f6d69722d73332d63646e2d63662e626568616e63652e6e65742f70726f6a6563745f6d6f64756c65732f646973702f3630313031343131363737303437352e363036386265666634363430612e676966" src="https://github.com/user-attachments/assets/1fcb7451-ba12-47a2-b494-63a64576688c" />
+<img align="right” alt="coding”  width="500" height="350" alt="68747470733a2f2f6d69722d73332d63646e2d63662e626568616e63652e6e65742f70726f6a6563745f6d6f64756c65732f646973702f3630313031343131363737303437352e363036386265666634363430612e676966" src="https://github.com/user-attachments/assets/1fcb7451-ba12-47a2-b494-63a64576688c"/>
 
-￼
-”>
 
 - 📫 How to reach me **pallavisahal91@gmail.com**
 
